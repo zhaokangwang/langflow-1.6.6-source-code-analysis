@@ -131,7 +131,7 @@ jobs:
 
       - name: Upload Artifact
         if: steps.check-version.outputs.skipped == 'false'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: dist-base
           path: src/backend/base/dist
@@ -216,7 +216,7 @@ jobs:
       # PyPI publishing moved to after cross-platform testing
 
       - name: Upload Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: dist-main
           path: dist
